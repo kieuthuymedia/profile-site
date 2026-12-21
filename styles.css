@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#f7e8ff,transparent 55%),#fbfaf8;color:#241f2e}
+.card{width:min(640px,100%);background:rgba(255,255,255,.86);border:1px solid #eadff5;border-radius:28px;padding:clamp(28px,6vw,52px);box-shadow:0 24px 70px rgba(80,50,120,.14)}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:#7c4dbd;margin:0 0 12px}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);line-height:1;margin:0}
+.intro{font-size:1.08rem;line-height:1.65;color:#5d546c}
+nav{display:grid;gap:12px;margin:30px 0}
+a{display:block;padding:15px 18px;border:1px solid #e3d5f4;border-radius:16px;color:inherit;text-decoration:none;font-weight:650;background:#fff;transition:.18s}
+a:hover,a:focus-visible{transform:translateY(-1px);border-color:#9b6dd6;box-shadow:0 8px 24px rgba(124,77,189,.14)}
+.contact{color:#6d637c;margin-bottom:0}
+@media(prefers-color-scheme:dark){body{background:radial-gradient(circle at top,#38254f,transparent 55%),#17131f;color:#f5f0fb}.card{background:rgba(35,28,47,.9);border-color:#4a3866}.intro,.contact{color:#c9bdd9}a{background:#241c33;border-color:#4a3866}}
