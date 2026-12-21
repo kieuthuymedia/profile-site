@@ -1,4 +1,4 @@
-# Kiều Thủy — Profile Site
+# Kiều Thủy - Profile Site
 
 Trang giới thiệu tĩnh (HTML + CSS, không cần build) cho Kiều Thủy / Kieu Thuy Media.
 
